@@ -1,11 +1,11 @@
 include:
-  - component: gitlab.devnw.com/platform/ci-catalog/mr-policy@v1.64.2
+  - component: gitlab.devnw.com/platform/ci-catalog/mr-policy@v1.71.0
     inputs:
       image: registry.devnw.com/platform/ci-catalog/signing@sha256:405efbbaeddf74d176b399ac470d574eb92e548b2d5481f0897c50c559df798c
   - project: platform/ci-catalog
     file: /workflow.yml
-    ref: v1.64.2
-  - component: gitlab.devnw.com/platform/ci-catalog/zig-version-tag-check@v1.58.0
+    ref: v1.71.0
+  - component: gitlab.devnw.com/platform/ci-catalog/zig-version-tag-check@v1.71.0
     inputs:
       tags: [container-build, linux, amd64]
 
